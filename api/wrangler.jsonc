@@ -1,0 +1,14 @@
+{
+  "name": "api",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-04-14",
+
+  // Add this block for your D1 Database
+  "d1_databases": [
+    {
+      "binding": "MEMORI_DB",
+      "database_name": "memori-db",
+      "database_id": "4cd48e14-af9b-4468-9b0e-300aa3aab83f",
+    },
+  ],
+}
